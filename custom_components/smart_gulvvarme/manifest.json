@@ -1,0 +1,12 @@
+{
+  "domain": "smart_gulvvarme",
+  "name": "Smart Gulvvarme",
+  "codeowners": ["@gertkjerslev"],
+  "config_flow": true,
+  "documentation": "https://github.com/gertkjerslev/ha-smart-gulvvarme",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/gertkjerslev/ha-smart-gulvvarme/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
